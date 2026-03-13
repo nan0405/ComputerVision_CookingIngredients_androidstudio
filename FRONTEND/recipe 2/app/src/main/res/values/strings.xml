@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VietRecipes</string>
+    <string name="search_hint">Nhập nguyên liệu, ví dụ: "thịt, tôm"</string>
+    <string name="take_photo">Chụp ảnh nguyên liệu</string>
+    <string name="search">Tìm món</string>
+</resources>

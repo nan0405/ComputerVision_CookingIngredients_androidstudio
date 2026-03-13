@@ -1,0 +1,6 @@
+@VNRecipes_HostAddress = http://localhost:5189
+
+GET {{VNRecipes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

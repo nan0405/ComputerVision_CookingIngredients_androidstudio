@@ -1,0 +1,8 @@
+<resources>
+    <color name="cozy_bg">#FFF6EE</color> <!-- ấm áp -->
+    <color name="accent">#B0412E</color> <!-- đỏ gạch -->
+    <color name="card">#FFFFFF</color>
+    <color name="text_primary">#2E2E2E</color>
+    <color name="accent_dark">#E65100</color>   <!-- Màu cam đậm cho nút thứ 2 -->
+    <color name="error">#D32F2F</color>         <!-- Màu đỏ cho kết quả -->
+</resources>
